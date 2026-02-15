@@ -9,9 +9,9 @@ I specialize in the functional verification of complex SoC interconnects and the
 ### 🛠️ Technical Arsenal
 
 * **Verification:** UVM 1.2, SystemVerilog, CRV, Coverage-Driven Verification, Scoreboarding.
-* **Design:** Verilog/RTL, RISC-V (RV32IMF), AMBA AXI4, CHI, Wishbone.
-* **Tools:** Cadence Xcelium & Genus, Siemens Questa, Xilinx Vivado, Synopsys DC.
-* **Architecture:** Superscalar pipelines, Cache Coherency (CHI), Edge AI Acceleration.
+* **Design & Implementation:** RTL (Verilog/SV), MMMC Synthesis, PPA Optimization, Gate-Level Simulation (GLS).
+* **Protocols & Arch:** RISC-V (RV32IMF), AMBA AXI4, CHI, Wishbone, Superscalar Pipelines.
+* **EDA Tools:** Cadence Genus & Xrun, Xilinx Vivado, Siemens Questa, Synopsys DC.
 
 ---
 
@@ -21,10 +21,16 @@ I specialize in the functional verification of complex SoC interconnects and the
 A modular ecosystem for verifying AXI4 Master and Slave IPs. Features unaligned access testing, byte-level strobe management, and handshake saturation logic.
 
 #### [Hornet: RISC-V Edge AI Accelerator](https://github.com/jsphtkn/Edge-AI-RISC-V-Accelerator)
-The first FPGA implementation of the "Hornet" RV32IMF processor. Optimized memory drivers to enable real-time AI inference workloads on hardware.
+FPGA implementation of the "Hornet" RV32IMF processor. Optimized memory drivers and custom RTL to enable real-time AI inference workloads on hardware.
+
+#### 🔒 Multiport RF: Comparative PPA & MMMC Analysis (Private)
+A deep-dive into physical implementation trade-offs between FF and Latch-based 2W4R Register Files. 
+* **Flow:** Cadence Genus MMMC synthesis (4 corners), SDF back-annotation, and functional GLS.
+* **Insight:** Evaluated area efficiency vs. timing bottlenecks in clock-gating logic.
+* *Note: Repository private to comply with PDK/Vendor NDAs. Reports available upon request.*
 
 #### [Universal UART UVM Environment](https://github.com/jsphtkn/uvm-uart-verification)
-A clean implementation of UVM methodology applied to asynchronous protocols, featuring a regression suite for multiple industrial baud rates.
+Industrial-grade UVM environment for full-duplex UART controllers, featuring constrained-random stress testing and multi-baudrate regression.
 
 ---
 
