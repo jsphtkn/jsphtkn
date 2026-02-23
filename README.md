@@ -20,7 +20,7 @@ I specialize in the functional verification of complex SoC interconnects and the
 #### [AMBA AXI4 UVM Verification Suite](https://github.com/jsphtkn/uvm-amba-axi4-vip)
 A modular ecosystem for verifying AXI4 Master and Slave IPs. Features unaligned access testing, byte-level strobe management, and handshake saturation logic.
 
-#### [Hornet: RISC-V Edge AI Accelerator](https://github.com/jsphtkn/Edge-AI-RISC-V-Accelerator)
+#### [Hornet: RISC-V Edge AI Accelerator](https://github.com/GSTL-ITU/HORNET-RV32IMF-For-AI-Applications)
 FPGA implementation of the "Hornet" RV32IMF processor. Optimized memory drivers and custom RTL to enable real-time AI inference workloads on hardware.
 
 #### 🔒 Multiport RF: Comparative PPA & MMMC Analysis (Private)
