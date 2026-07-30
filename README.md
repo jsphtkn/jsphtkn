@@ -2,7 +2,7 @@
 
 **Hardware Design & Verification Engineer | RISC-V Architecture | UVM & SystemVerilog**
 
-I specialize in the functional verification of complex SoC interconnects and the design of high-performance RISC-V accelerators. My work focuses on bridging the gap between architectural specifications and silicon-ready RTL through industrial-grade verification methodologies.
+I specialize in the functional verification of complex SoC interconnects and the design of high-performance RISC-V accelerators. My work focuses on bridging the gap between architectural specifications and silicon-ready RTL through industrial-grade verification methodologies. I have worked on Post-Quantum Crypto systems, Computer Architecture, and Artificial Intelligence accelerators.
 
 ---
 
@@ -16,6 +16,9 @@ I specialize in the functional verification of complex SoC interconnects and the
 ---
 
 ### 🚀 Key Projects
+
+#### [CVA6 for Post-Quantum Cryptography](https://github.com/GSTL-ITU/cva6-pqc)
+QUASAR, an EU project, focusing on improving PQC algorithms against Side-Channel and Fault Injection attacks. As part of a team, I am currently working on implementing, verifying, and testing the CVA6. We created a Docker environment and several documents for a common ground. Thus far, we have tested ML-DSA, ML-KEM, and FN-DSA both on Verilator and FPGA. This project aims to advance logic techniques to HW/SW solutions to meet real-time timing and provide SCA- and FI-secure PQC IPs. 
 
 #### [AMBA AXI4 UVM Verification Suite](https://github.com/jsphtkn/uvm-amba-axi4-vip)
 A modular ecosystem for verifying AXI4 Master and Slave IPs. Features unaligned access testing, byte-level strobe management, and handshake saturation logic.
